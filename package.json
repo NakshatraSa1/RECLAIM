@@ -1,0 +1,1 @@
+{"name":"reclaim","version":"1.0.0","private":true,"description":"Reclaim - agentic lost & found for campuses","scripts":{"start":"npx serve public","test":"node --test tests/"}}
